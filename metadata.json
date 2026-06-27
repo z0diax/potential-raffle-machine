@@ -1,0 +1,6 @@
+{
+  "name": "On-Cue Raffle",
+  "description": "A professional, high-fidelity raffle drawing application to manage entrants, import from Google Sheets, and draw winners in fullscreen with beautiful animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
